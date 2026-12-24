@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.1](https://github.com/emu198x/scorpion-ula/compare/emu198x-scorpion-ula-v0.2.0...emu198x-scorpion-ula-v0.2.1) - 2026-12-24
+
+### Dependencies
+
+- *(deps)* update emu198x-sinclair-zx-spectrum-ula requirement
+
+### Fixed
+
+- move the Scorpion to the current ULA engine and keep old saves
+
 ## 0.2.0
 
 ### Fixed
