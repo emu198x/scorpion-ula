@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.2](https://github.com/emu198x/scorpion-ula/compare/emu198x-scorpion-ula-v0.2.1...emu198x-scorpion-ula-v0.2.2) - 2026-12-24
+
+### Added
+
+- offer the crate under MIT or Apache-2.0
+
 ## [0.2.1](https://github.com/emu198x/scorpion-ula/compare/emu198x-scorpion-ula-v0.2.0...emu198x-scorpion-ula-v0.2.1) - 2026-12-24
 
 ### Dependencies
