@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.3](https://github.com/emu198x/scorpion-ula/compare/emu198x-scorpion-ula-v0.2.2...emu198x-scorpion-ula-v0.2.3) - 2026-12-29
+
+### Performance
+
+- let a machine leave drawing until something could notice it
+
 ## [0.2.2](https://github.com/emu198x/scorpion-ula/compare/emu198x-scorpion-ula-v0.2.1...emu198x-scorpion-ula-v0.2.2) - 2026-12-24
 
 ### Added
