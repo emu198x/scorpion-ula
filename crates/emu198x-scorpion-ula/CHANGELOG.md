@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.4](https://github.com/emu198x/scorpion-ula/compare/emu198x-scorpion-ula-v0.2.3...emu198x-scorpion-ula-v0.2.4) - 2026-12-30
+
+### Added
+
+- say how long the Scorpion's ULA leaves the CPU alone
+
 ## [0.2.3](https://github.com/emu198x/scorpion-ula/compare/emu198x-scorpion-ula-v0.2.2...emu198x-scorpion-ula-v0.2.3) - 2026-12-29
 
 ### Performance
